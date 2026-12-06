@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Noor Store: handmade accessories and gifts in Cairo.">
+  <title>Contact | Noor Store</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Noor<span>Store</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+    <nav id="nav">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Products</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="page-title">
+      <h1>Contact Us</h1>
+      <p>Questions, custom orders or feedback? Write to us.</p>
+    </section>
+
+    <section class="container contact">
+      <form class="form" action="#" method="post">
+        <h2>Send a message</h2>
+
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" placeholder="Sara Ahmed" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+          <option>General question</option>
+          <option>Custom order</option>
+          <option>Feedback</option>
+        </select>
+
+        <label for="msg">Message</label>
+        <textarea id="msg" name="msg" required></textarea>
+
+        <button type="submit" class="btn">Send</button>
+      </form>
+
+      <aside class="info">
+        <h2>Find us</h2>
+        <dl>
+          <dt>Address</dt>
+          <dd>25 Tahrir St, Cairo</dd>
+          <dt>Working hours</dt>
+          <dd>Every day, 10 AM to 10 PM</dd>
+          <dt>Phone</dt>
+          <dd><a href="tel:+201000000000">+20 100 000 0000</a></dd>
+        </dl>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Noor Store. All rights reserved.</p>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Products</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
