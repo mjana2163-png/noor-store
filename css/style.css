@@ -273,11 +273,53 @@ h1, h2, h3 {
 .info h2 { margin-bottom: 8px; }
 .info dt { font-weight: 600; color: var(--brand); margin-top: 14px; }
 
+/* 8b. Login / Sign up page */
+.auth { max-width: 500px; }
+.auth-box {
+  background: #fff;
+  padding: 28px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.tabs {
+  display: flex;
+  gap: 6px;
+  padding: 6px;
+  background: var(--cream);
+  border-radius: 50px;
+}
+.tab {
+  flex: 1;
+  padding: 10px;
+  border: 0;
+  border-radius: 50px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .2s;
+}
+.tab.active { background: var(--brand); color: #fff; }
+.auth-form { padding: 0; box-shadow: none; background: none; }
+.auth-form[hidden] { display: none; }
+.form label.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 400;
+}
+.form .check input { width: auto; }
+.btn.full { width: 100%; }
+.auth-msg { margin-top: 14px; font-weight: 600; color: var(--brand); text-align: center; }
+.auth-msg.error { color: #b3261e; }
+
 /* 9. Responsive */
 @media (max-width: 900px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
   .contact { grid-template-columns: 1fr; }
   .products { grid-template-columns: repeat(3, 1fr); }
+  .nav-links { gap: 18px; }
 }
 @media (max-width: 640px) {
   .menu-btn {
